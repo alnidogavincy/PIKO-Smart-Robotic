@@ -125,15 +125,19 @@ Otomatis mendeteksi kondisi awal pin sentuh saat booting (tahan terhadap modul *
 ## 📂 Struktur Folder
 
 ```text
-PIKO_V4_0/
-├── PIKO_V4_0.ino                     # Kode utama ESP32-C3 SuperMini (V4.0)
-├── README.md                         # Dokumentasi proyek GitHub
+PIKO-Smart Robotic/
+├── PIKO_V4_0/
+│   └── PIKO_V4_0.ino                     # Kode utama ESP32-C3 SuperMini (V4.0)
+├── README.md                             # Dokumentasi proyek GitHub
 ├── docs/
-│   ├── diagram_arsitektur_iot_piko.png  # Diagram Blok & Arsitektur 4-Layer IoT
-│   └── diagram_rangkaian_piko.png       # Diagram Rangkaian (Wiring Schematic)
+│   ├── diagram_arsitektur_iot_piko.png   # Diagram Blok & Arsitektur 4-Layer IoT
+│   ├── diagram_rangkaian_piko.png        # Diagram Rangkaian (Wiring Schematic)
+│   ├── foto_wajah_piko.jpg               # Prototipe Wajah PIKO & Sensor TTP223 + DHT11
+│   ├── foto_jam_piko.jpg                 # Prototipe Cyber Desk Clock NTP & Mini PIKO
+│   └── foto_telegram_piko.jpg            # Screenshot Dashboard Bot Telegram 2-Arah
 └── extras/
-    ├── AMBIL_TOKEN_SPOTIFY.bat       # Peluncur 1-klik ambil Refresh Token Spotify
-    └── get_spotify_token.ps1         # Skrip OAuth2 Spotify (Native Windows PowerShell)
+    ├── AMBIL_TOKEN_SPOTIFY.bat           # Peluncur 1-klik ambil Refresh Token Spotify
+    └── get_spotify_token.ps1             # Skrip OAuth2 Spotify (Native Windows PowerShell)
 ```
 
 ---
@@ -151,11 +155,10 @@ PIKO_V4_0/
 
 ## 📸 Dokumentasi Prototipe
 
-> *(Tambahkan foto prototipe & screenshot Telegram kamu di folder `docs/` lalu tampilkan di sini)*
-
-| Wajah PIKO & Ekspresi | Dashboard Suhu & Spotify | Bot Telegram 2-Arah |
+| Wajah PIKO & Sensor (2× TTP223 + DHT11) | Cyber Desk Clock NTP & Mini PIKO | Dashboard Bot Telegram 2-Arah |
 | :---: | :---: | :---: |
-| *Tambahkan foto `docs/foto_wajah.jpg`* | *Tambahkan foto `docs/foto_spotify.jpg`* | *Tambahkan foto `docs/foto_telegram.jpg`* |
+| <img src="docs/foto_wajah_piko.jpg" alt="Wajah PIKO dan Sensor TTP223 + DHT11" width="260"/> | <img src="docs/foto_jam_piko.jpg" alt="Cyber Desk Clock NTP dan Mini PIKO" width="260"/> | <img src="docs/foto_telegram_piko.jpg" alt="Dashboard Bot Telegram 2-Arah PIKO V4.0" width="230"/> |
+| *Casing prototipe dengan layar OLED 1,3" SH1106, 2× sensor sentuh TTP223, dan modul DHT11 aktif.* | *Tampilan jam NTP real-time (`WIB`) + Mini PIKO dengan penutup sensor sentuh terpasang rapi.* | *Kontrol & monitoring 2-arah via Bot Telegram (`PIKO Robot`) lengkap dengan tombol inline.* |
 
 ---
 
