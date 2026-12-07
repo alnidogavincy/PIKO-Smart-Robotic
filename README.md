@@ -1,4 +1,4 @@
-# 🤖 PIKO V4.0 — Smart Desktop Companion Robot (ESP32-C3 + OLED + Telegram + Spotify)
+# 🤖 PIKO V4.0 - Smart Desktop Companion Robot (ESP32-C3 + OLED + Telegram + Spotify)
 
 <p align="center">
   <img src="https://img.shields.io/badge/MCU-ESP32--C3%20SuperMini-1E293B?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32-C3 SuperMini"/>
@@ -165,6 +165,6 @@ PIKO-Smart Robotic/
 ## 👨‍💻 Author
 
 **Muhammad Alnido Gavincy** (`2413025059`)  
-Program Studi S-1 Pendidikan Teknologi Informasi  
-Fakultas Keguruan dan Ilmu Pengetahuan Alam — **Universitas Lampung (UNILA)**  
+Program Studi S1 Pendidikan Teknologi Informasi  
+Fakultas Keguruan dan Ilmu Pengetahuan Alam - **Universitas Lampung (UNILA)**  
 Proyek Mata Kuliah **Internet of Things (IoT)**
